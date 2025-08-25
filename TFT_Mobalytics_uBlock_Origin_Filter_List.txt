@@ -1,0 +1,14 @@
+mobalytics.gg##:is(a,button,div,span,section,aside):has-text(/Remove( all)? ads/i)
+mobalytics.gg##:is(div,section,aside):has(:is(a,button,span,strong):has-text(/Remove( all)? ads/i))
+mobalytics.gg##aside > div[class]:has-text(/Remove ads/i)
+mobalytics.gg##[style]:has-text(/Remove( all)? ads/i)
+mobalytics.gg##:is(a,button,span):has-text(/Remove( all)? ads/i):upward(3)
+mobalytics.gg##*:matches-css-before(content:/Remove( all)? ads/i)
+mobalytics.gg###web-tft-display-footer-d
+mobalytics.gg###web-tft-display-footer-d:upward(2)
+mobalytics.gg##[id^="web-tft-display-footer"]:upward(2)
+mobalytics.gg##.m-1hsuptt
+mobalytics.gg###tft-nitro-video
+mobalytics.gg##div:has(span:has-text(/^Advertisement$/))
+mobalytics.gg##aside:style(display: none !important)
+mobalytics.gg##main:style(width: 100% !important; max-width: 100% !important)
